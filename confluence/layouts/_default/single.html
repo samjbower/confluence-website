@@ -1,0 +1,21 @@
+{{/* layouts/_default/single.html or layouts/news/single.html */}}
+{{ define "title" }}{{ .Title }}{{ end }}
+{{ define "main" }}
+
+{{ partial "breadcrumb.html" . }}
+
+<article class="py-4">
+  <div class="page-container mx-auto" style="max-width: 800px;">
+    <header class="mb-4">
+      <h1 class="display-6 mb-1">{{ .Title }}</h1>
+      <div class="text-muted">
+        {{ .Date.Format "Jan 2, 2006" }}
+        {{ with .Params.author }} · By {{ . }}{{ end }}
+      </div>
+    </header>
+    <div class="content">
+      {{ .Content }}
+    </div>
+  </div>
+</article>
+{{ end }}

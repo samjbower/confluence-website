@@ -1,0 +1,37 @@
+{{ define "title" }}News{{ end }}
+{{ define "main" }}
+
+{{ partial "breadcrumb.html" . }}
+
+<section class="py-5">
+  <div class="page-container">
+    <h1 class="about-title mb-4">Posts</h1>
+    {{ $p := .Paginate .Pages.ByDate.Reverse }}
+    {{ if gt $p.TotalNumberOfElements 0 }}
+      <div class="vstack gap-4">
+        {{ range $p.Pages }}
+          <article>
+            <h2 class="h4 mb-1">
+              <a class="text-decoration-none" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </h2>
+            <div class="text-muted mb-2">
+              {{ .Date.Format "Jan 2, 2006" }}
+              {{ with .Params.author }} · By {{ . }}{{ end }}
+            </div>
+            <p class="mb-0">{{ with .Params.summary }}{{ . }}{{ else }}{{ .Plain | truncate 200 }}{{ end }}</p>
+          </article>
+        {{ end }}
+      </div>
+
+      <nav class="mt-4">
+        <ul class="pagination">
+          {{ if $p.HasPrev }}<li class="page-item"><a class="page-link" href="{{ $p.Prev.URL }}">Newer</a></li>{{ end }}
+          {{ if $p.HasNext }}<li class="page-item"><a class="page-link" href="{{ $p.Next.URL }}">Older</a></li>{{ end }}
+        </ul>
+      </nav>
+    {{ else }}
+      <p>No news yet.</p>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

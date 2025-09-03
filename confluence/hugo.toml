@@ -1,0 +1,6 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "Confluence"
+publishDir = "../public"
+[markup.goldmark.renderer]
+  unsafe = true

@@ -1,0 +1,11 @@
+{{/* layouts/partials/breadcrumb.html */}}
+<div class="page-container py-2">
+  <div class="btn-group btn-group-sm" role="group" aria-label="breadcrumb">
+    {{ if .IsPage }}
+      <a class="btn btn-outline-secondary" href='{{ printf "/%s/" .Section | relURL }}'>{{ .Section }}</a>
+      <a class="btn btn-outline-secondary active disabled" href="#">{{ .File.BaseFileName }}</a>
+    {{ else if .IsSection }}
+      <a class="btn btn-outline-secondary active disabled" href="#">{{ .Section }}</a>
+    {{ end }}
+  </div>
+</div>

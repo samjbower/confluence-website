@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Announcement on Confluence</title>
+    <link>/tags/announcement/</link>
+    <description>Recent content in Announcement on Confluence</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 09 Aug 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="/tags/announcement/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Confluence launches data storytelling lab</title>
+      <link>/news/confluence-launch/</link>
+      <pubDate>Sat, 09 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>/news/confluence-launch/</guid>
+      <description>We’re starting a lab to turn messy datasets into clear, visual and editorial narratives!</description>
+    </item>
+  </channel>
+</rss>
